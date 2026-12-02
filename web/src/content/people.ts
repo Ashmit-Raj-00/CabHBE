@@ -113,25 +113,32 @@ export const speakers: Advisor[] = [
   fromPanel("Prof. (Dr.) Syamal Roy"),
   {
     name: "Dr. Priyankar Sen",
-    detail: "Vellore Institute of Technology (VIT), Chennai",
+    detail: "Assoc. Prof., Centre for Bio-Separation Technology, VIT Vellore",
     country: "India",
+    image: "/images/advisors/priyankar-sen.webp",
+    bio: "Associate Professor at VIT's Centre for Bio-Separation Technology, with an M.Sc. from Utkal University, a Ph.D. from Aligarh Muslim University and postdoctoral work at NII, New Delhi. He works on protein biochemistry, bioseparations, structural biology and point-of-care amyloid detection kits, with 50+ papers and nearly 1,700 citations.",
   },
   fromPanel("Prof. (Dr.) Nguyen Duc Hoang"),
   {
     name: "Dr. Debashis Dutta",
-    detail: "MD, RR Animal Health Care",
+    detail: "Founder, MD & CEO, RR Animal Health Care Ltd., Hyderabad",
     country: "India",
+    image: "/images/advisors/debashis-dutta.webp",
+    bio: "Founder, Managing Director and CEO of RR Animal Health Care, a Hyderabad veterinary healthcare company making animal-health pharmaceuticals, nutritional supplements and productivity solutions for livestock and poultry. He holds an M.V.Sc. in Veterinary Biochemistry and builds industry–academia partnerships, including a research collaboration with WBUAFS.",
   },
   {
     name: "Dr. Sabyasachi Roy",
-    detail: "MD & CEO, Ceramad Pvt. Ltd.",
+    detail: "Founder, MD & CEO, Ceramat Pvt. Ltd.",
     country: "India",
+    image: "/images/advisors/sabyasachi-roy.webp",
+    bio: "Founder, Managing Director and CEO of Ceramat, which manufactures advanced bioceramics — nano-hydroxyapatite and calcium-phosphate materials for medical, dental and implant-coating use. With TDB-DST support, the company is developing 3D-printed, patient-specific bone grafts. He also advises Elementa Research.",
   },
   {
     name: "Dr. Nivedita Jena",
     detail: "Chief Operating Officer, DBT-ILS Bioincubator, BRIC–Institute of Life Sciences, Bhubaneswar",
     country: "India",
-    bio: "Chief Operating Officer (COO) of the DBT-ILS Bioincubator at the BRIC–Institute of Life Sciences (ILS) in Bhubaneswar, Odisha.",
+    image: "/images/advisors/nivedita-jena.webp",
+    bio: "Chief Operating Officer of the DBT-ILS Bioincubator, Bhubaneswar, with a Ph.D. in Organic Chemistry from IICT Hyderabad and postdoctoral work as an Alexander von Humboldt Fellow. Over two decades in biomedical research and technology translation, she has mentored 100+ life-science startups and works with BIRAC and Startup Odisha.",
   },
 ];
 
