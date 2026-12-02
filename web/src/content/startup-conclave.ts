@@ -179,6 +179,10 @@ export const conclavePartners = [
 
 // Startups registered for the conclave. Put logos in public/images/startup/registered/.
 // Leave `logo` empty to show a monogram tile until the logo arrives.
+// Logos still to add (confirmed by the organizers):
+//   Sichern Techno Health → the "alphaion" logo  → registered/sichern.jpg
+//   EarlyScreenDx         → purple block logo    → registered/earlyscreendx.jpg
+//   Kassvita              → blue-green DNA helix → registered/kassvita.webp
 export const conclaveStartups: {
   name: string;
   logo: string;
