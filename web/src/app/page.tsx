@@ -22,6 +22,7 @@ import {
   importantDates,
   trustBadges,
   speakers,
+  conclavePartners,
   feeTiers,
   earlyBirdDeadline,
   dates,
@@ -90,8 +91,11 @@ export default function Home() {
                 Submit Your Abstract
               </Button>
             </div>
+
+            <HeroPartners className="hidden lg:block" />
           </div>
 
+          <div className="grid gap-6 md:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] md:items-center lg:grid-cols-1">
           <div className="hero-card-in rounded-[22px] bg-cream p-6 shadow-[0_40px_80px_-30px_rgba(90,8,20,0.55)] sm:p-7">
             <div className="flex items-center gap-5 border-b border-border pb-6">
               <CountdownBadge />
@@ -124,6 +128,10 @@ export default function Home() {
                 value="Peer-reviewed; selected full papers published"
               />
             </dl>
+          </div>
+
+          {/* Below lg the card stacks under the headline, leaving room beside it. */}
+          <HeroPartners className="lg:hidden" stacked />
           </div>
         </div>
       </section>
@@ -354,6 +362,42 @@ function SpecRow({
         {icon && <MailIcon size={18} className="shrink-0" />}
         {value}
       </span>
+    </div>
+  );
+}
+
+function HeroPartners({ className = "", stacked = false }: { className?: string; stacked?: boolean }) {
+  return (
+    <div className={className}>
+      <div className="mb-3 text-xs font-bold uppercase tracking-wider text-cream/75">
+        Our Industry Partners
+      </div>
+      <ul className={`grid gap-3 ${stacked ? "grid-cols-3 md:grid-cols-1" : "max-w-xl grid-cols-3"}`}>
+        {conclavePartners.map((p) => {
+          const tile = (
+            <div className="grid h-16 place-items-center rounded-2xl bg-white px-4 shadow-[0_18px_40px_-22px_rgba(0,0,0,0.6)] transition-transform duration-300 hover:-translate-y-1 sm:h-20">
+              <Image
+                src={p.logo}
+                alt={p.name}
+                width={p.width}
+                height={p.height}
+                className={`h-auto max-h-10 w-auto max-w-[min(100%,11rem)] object-contain sm:max-h-12 ${p.fit}`}
+              />
+            </div>
+          );
+          return (
+            <li key={p.name}>
+              {p.url ? (
+                <a href={p.url} target="_blank" rel="noopener" className="block rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cream">
+                  {tile}
+                </a>
+              ) : (
+                tile
+              )}
+            </li>
+          );
+        })}
+      </ul>
     </div>
   );
 }
