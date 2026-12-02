@@ -97,17 +97,40 @@ const fromPanel = (name: string): Advisor => {
 };
 
 export const speakers: Advisor[] = [
-  fromPanel("Dr. Upendra Kumar Singh"),
-  fromPanel("Prof. Misri Gozan"),
-  fromPanel("Prof. (Dr.) Amit Chattopadhyay"),
-  fromPanel("Prof. (Dr.) Ashok Kumar"),
-  fromPanel("Prof. (Dr.) Syamal Roy"),
+  // Order follows the conference poster.
   fromPanel("Prof. (Dr.) Chowdhury Rafiqul Ahsan"),
+  fromPanel("Prof. Misri Gozan"),
+  fromPanel("Dr. Upendra Kumar Singh"),
+  fromPanel("Prof. (Dr.) Ashok Kumar"),
+  fromPanel("Prof. (Dr.) Amit Chattopadhyay"),
+  {
+    name: "Prof. A. B. Das",
+    detail: "CSIR Emeritus Professor, Department of Botany, Utkal University, Bhubaneswar",
+    country: "India",
+    image: "/images/advisors/ab-das.webp",
+    bio: "Prof. Anath Bandhu Das (Ph.D., University of Calcutta; D.Sc.) is a former Professor and Head of Botany at Utkal University. He works on plant cytogenetics, molecular biology and stress physiology, with a focus on mangrove salinity tolerance, heavy-metal toxicity and the Musa genome. His work has drawn nearly 13,000 citations.",
+  },
+  fromPanel("Prof. (Dr.) Syamal Roy"),
+  {
+    name: "Dr. Priyankar Sen",
+    detail: "Vellore Institute of Technology (VIT), Chennai",
+    country: "India",
+  },
+  fromPanel("Prof. (Dr.) Nguyen Duc Hoang"),
+  {
+    name: "Dr. Debashis Dutta",
+    detail: "MD, RR Animal Health Care",
+    country: "India",
+  },
+  {
+    name: "Dr. Sabyasachi Roy",
+    detail: "MD & CEO, Ceramad Pvt. Ltd.",
+    country: "India",
+  },
   {
     name: "Dr. Nivedita Jena",
     detail: "Chief Operating Officer, DBT-ILS Bioincubator, BRIC–Institute of Life Sciences, Bhubaneswar",
     country: "India",
-    // Add a portrait at /images/advisors/nivedita-jena.webp and set `image` to show it.
     bio: "Chief Operating Officer (COO) of the DBT-ILS Bioincubator at the BRIC–Institute of Life Sciences (ILS) in Bhubaneswar, Odisha.",
   },
 ];
