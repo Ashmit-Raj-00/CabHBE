@@ -97,26 +97,26 @@ const fromPanel = (name: string): Advisor => {
 };
 
 export const speakers: Advisor[] = [
-  // Order follows the conference poster.
+  // Order follows the speakers poster (public/downloads/cabhbe26-speakers-poster.jpg),
+  // then the other agenda speakers who are not on the poster.
   fromPanel("Prof. (Dr.) Chowdhury Rafiqul Ahsan"),
   fromPanel("Prof. Misri Gozan"),
   fromPanel("Dr. Upendra Kumar Singh"),
-  fromPanel("Prof. (Dr.) Ashok Kumar"),
-  fromPanel("Prof. (Dr.) Amit Chattopadhyay"),
   {
-    name: "Prof. A. B. Das",
-    detail: "CSIR Emeritus Professor, Department of Botany, Utkal University, Bhubaneswar",
+    name: "Dr. Amit Dutta",
+    detail: "Director, AICTE, New Delhi",
     country: "India",
-    image: "/images/advisors/ab-das.webp",
-    bio: "Prof. Anath Bandhu Das (Ph.D., University of Calcutta; D.Sc.) is a former Professor and Head of Botany at Utkal University. He works on plant cytogenetics, molecular biology and stress physiology, with a focus on mangrove salinity tolerance, heavy-metal toxicity and the Musa genome. His work has drawn nearly 13,000 citations.",
+    image: "/images/advisors/amit-dutta.webp",
+    bio: "Director at the All India Council for Technical Education (AICTE), New Delhi, and Guest of Eminence at CABHBE-26. His plenary talk looks at how disruptive AI is transforming the biological sciences.",
   },
+  fromPanel("Prof. (Dr.) Amit Chattopadhyay"),
   fromPanel("Prof. (Dr.) Syamal Roy"),
   {
-    name: "Dr. Priyankar Sen",
-    detail: "Assoc. Prof., Centre for Bio-Separation Technology, VIT Vellore",
+    name: "Dr. J. N. Verma",
+    detail: "Founder & MD, Life Care Innovations Pvt. Ltd.",
     country: "India",
-    image: "/images/advisors/priyankar-sen.webp",
-    bio: "Associate Professor at VIT's Centre for Bio-Separation Technology, with an M.Sc. from Utkal University, a Ph.D. from Aligarh Muslim University and postdoctoral work at NII, New Delhi. He works on protein biochemistry, bioseparations, structural biology and point-of-care amyloid detection kits, with 50+ papers and nearly 1,700 citations.",
+    image: "/images/advisors/jn-verma.webp",
+    bio: "Founder and Managing Director of Life Care Innovations Pvt. Ltd. He chairs the conference session on Sustainable Bioeconomy & Bio-entrepreneurship and speaks on the challenges and opportunities of entrepreneurship in biotechnology.",
   },
   fromPanel("Prof. (Dr.) Nguyen Duc Hoang"),
   {
@@ -132,6 +132,20 @@ export const speakers: Advisor[] = [
     country: "India",
     image: "/images/advisors/sabyasachi-roy.webp",
     bio: "Founder, Managing Director and CEO of Ceramat, which manufactures advanced bioceramics — nano-hydroxyapatite and calcium-phosphate materials for medical, dental and implant-coating use. With TDB-DST support, the company is developing 3D-printed, patient-specific bone grafts. He also advises Elementa Research.",
+  },
+  {
+    name: "Prof. A. B. Das",
+    detail: "CSIR Emeritus Professor, Department of Botany, Utkal University, Bhubaneswar",
+    country: "India",
+    image: "/images/advisors/ab-das.webp",
+    bio: "Prof. Anath Bandhu Das (Ph.D., University of Calcutta; D.Sc.) is a former Professor and Head of Botany at Utkal University. He works on plant cytogenetics, molecular biology and stress physiology, with a focus on mangrove salinity tolerance, heavy-metal toxicity and the Musa genome. His work has drawn nearly 13,000 citations.",
+  },
+  {
+    name: "Dr. Priyankar Sen",
+    detail: "Assoc. Prof., Centre for Bio-Separation Technology, VIT Vellore",
+    country: "India",
+    image: "/images/advisors/priyankar-sen.webp",
+    bio: "Associate Professor at VIT's Centre for Bio-Separation Technology, with an M.Sc. from Utkal University, a Ph.D. from Aligarh Muslim University and postdoctoral work at NII, New Delhi. He works on protein biochemistry, bioseparations, structural biology and point-of-care amyloid detection kits, with 50+ papers and nearly 1,700 citations.",
   },
   {
     name: "Dr. Nivedita Jena",

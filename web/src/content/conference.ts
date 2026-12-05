@@ -29,8 +29,8 @@ export const event = {
   startDate: `${dates.conferenceStart}T00:00:00`,
   venue: "GIET University, Gunupur, Odisha",
   venueFull: "GIET University, Gunupur, Odisha – 765022, India",
-  organizer: "Department of Biotechnology, GIET University",
-  associate: "DBT-BIRAC E-YUVA Center",
+  organizer: "Department of Biotechnology & BIRAC E-YUVA Center, GIET University",
+  associate: "School of Agriculture and School of Pharmacy",
   submissionEmail: "conferencebiotech@giet.edu",
   website: "https://www.gietu.com/cabhbe-2026",
   conveners: [
@@ -150,6 +150,16 @@ export const trustBadges = [
 
 // Files on the Downloads page. Put the PDF in public/downloads/ and add a block here.
 export const downloads = [
+  {
+    title: "Conference Agenda",
+    description: "The full three-day programme: plenaries, keynotes, paper and startup presentations.",
+    href: "/downloads/cabhbe26-agenda.pdf",
+  },
+  {
+    title: "Speakers Poster",
+    description: "Speakers, organisers and partners of CABHBE-26 (image).",
+    href: "/downloads/cabhbe26-speakers-poster.jpg",
+  },
   {
     title: "Offline Registration Form",
     description: "Print and fill this out by hand if you'd rather not use the online form.",

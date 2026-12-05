@@ -5,7 +5,7 @@ import { MailIcon, WhatsappIcon } from "./icons";
 
 export function Footer() {
   return (
-    <footer className="bg-forest-deep text-white">
+    <footer className="bg-forest-deep text-white print:hidden">
       <div aria-hidden className="h-1 w-full bg-linear-to-r from-white/40 via-white to-white/40" />
       <div className="mx-auto grid max-w-6xl gap-9 px-6 py-12 sm:gap-10 sm:px-8 sm:py-14 md:grid-cols-[1.3fr_1fr_1.2fr_1fr]">
         <div>
@@ -31,6 +31,7 @@ export function Footer() {
           <div className="mb-4 text-base font-bold">Quick Links</div>
           <div className="grid grid-cols-2 gap-x-6 gap-y-2.5 text-[15px] text-white/80 md:flex md:flex-col">
             <Link href="/about" className="hover:text-white">About</Link>
+            <Link href="/agenda" className="hover:text-white">Agenda</Link>
             <Link href="/registration" className="hover:text-white">Registration</Link>
             <Link href="/about#committee" className="hover:text-white">Committee</Link>
             <Link href="/explore" className="hover:text-white">Explore the Region</Link>

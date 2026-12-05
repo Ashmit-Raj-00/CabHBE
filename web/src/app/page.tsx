@@ -23,6 +23,8 @@ import {
   trustBadges,
   speakers,
   conclavePartners,
+  conferencePartners,
+  speakersPoster,
   feeTiers,
   earlyBirdDeadline,
   dates,
@@ -69,7 +71,7 @@ export default function Home() {
           <div className="hero-in flex flex-col gap-4 sm:gap-6">
             <div className="inline-flex w-fit items-center gap-2 rounded-full border border-cream/30 bg-white/10 px-3.5 py-2 text-[13px] font-semibold text-cream/90 sm:px-4.5 sm:py-2.5 sm:text-sm">
               <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-gold" aria-hidden />
-              Department of Biotechnology &nbsp;·&nbsp; in association with {event.associate}
+              Department of Biotechnology &amp; BIRAC E-YUVA Center &nbsp;·&nbsp; in association with {event.associate}
             </div>
 
             <h1 className="font-heading text-[28px] leading-[1.15] text-cream sm:text-[42px] sm:leading-[1.1]">
@@ -87,8 +89,8 @@ export default function Home() {
               <Button href="/registration" variant="cream">
                 Register Now
               </Button>
-              <Button href="/call-for-papers" variant="outline-light">
-                Submit Your Abstract
+              <Button href="/agenda" variant="outline-light">
+                View Agenda <ArrowRightIcon size={20} />
               </Button>
             </div>
 
@@ -146,6 +148,32 @@ export default function Home() {
         </div>
       </Section>
 
+      {/* ORGANISERS & PARTNERS */}
+      <Section className="border-t border-border pt-6 sm:pt-8">
+        <h2 className="mb-5 text-center text-sm font-bold uppercase tracking-wider text-ink-soft">
+          Organisers &amp; Partners
+        </h2>
+        <ul className="stagger grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-5">
+          {conferencePartners.map((p) => (
+            <li
+              key={p.name}
+              className="flex flex-col items-center gap-3 rounded-2xl border border-border bg-white p-4 text-center"
+            >
+              <div className="grid h-16 w-full place-items-center">
+                <Image
+                  src={p.logo}
+                  alt={p.name}
+                  width={240}
+                  height={96}
+                  className="h-auto max-h-16 w-auto max-w-full object-contain"
+                />
+              </div>
+              <div className="text-xs font-bold uppercase tracking-wide text-red">{p.role}</div>
+            </li>
+          ))}
+        </ul>
+      </Section>
+
       {/* THEME OF PAPERS */}
       <Section className="border-t border-border bg-wash">
         <SectionHeading
@@ -196,9 +224,19 @@ export default function Home() {
           subtitle="Joining CABHBE-26 from India, Indonesia, Ireland, Vietnam and Bangladesh. Tap About on any card to read more."
         />
         <AdvisorMarquee advisors={speakers} />
-        <div className="mt-6 text-center">
-          <Button href="/about#committee" variant="outline">
-            See the Full Committee <ArrowRightIcon size={20} />
+        <div className="mt-6 flex flex-wrap items-center justify-center gap-3 sm:gap-4">
+          <Button href="/agenda">
+            View the Agenda <ArrowRightIcon size={20} />
+          </Button>
+          <a
+            href={speakersPoster}
+            download
+            className="inline-flex h-12 items-center justify-center gap-2 rounded-xl border-2 border-ink bg-white px-6 text-base font-semibold text-ink transition-all duration-200 hover:-translate-y-0.5 hover:border-red hover:bg-red hover:text-white hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red sm:h-14 sm:px-8 sm:text-lg"
+          >
+            <DownloadIcon size={20} /> Speakers Poster
+          </a>
+          <Button href="/about#committee" variant="link">
+            See the full committee
           </Button>
         </div>
       </Section>

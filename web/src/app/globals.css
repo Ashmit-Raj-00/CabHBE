@@ -477,3 +477,22 @@ body {
   pointer-events: none;
 }
 .glow-card:hover::before { opacity: 1; }
+
+/* Printing (e.g. "Save as PDF" on the Agenda page): show everything at once. */
+@media print {
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .hero-in > *,
+  .hero-card-in,
+  [data-reveal] .stagger > * {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

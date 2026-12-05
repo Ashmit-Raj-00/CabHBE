@@ -8,3 +8,4 @@ export * from "./venue";
 export * from "./explore";
 export * from "./faq";
 export * from "./startup-conclave";
+export * from "./agenda";

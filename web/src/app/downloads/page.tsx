@@ -30,7 +30,7 @@ export default function DownloadsPage() {
               </div>
               <div className="text-lg font-bold text-ink">{file.title}</div>
               <p className="text-base leading-relaxed text-ink-mid">{file.description}</p>
-              <span className="text-sm font-semibold text-red">Download PDF</span>
+              <span className="text-sm font-semibold text-red">{file.href.endsWith(".pdf") ? "Download PDF" : "Download"}</span>
             </a>
           ))}
         </div>

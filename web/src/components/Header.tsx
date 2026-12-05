@@ -9,6 +9,7 @@ import { event } from "@/content";
 
 const navLinks = [
   { href: "/about", label: "About" },
+  { href: "/agenda", label: "Agenda" },
   { href: "/call-for-papers", label: "Call for Papers" },
   { href: "/venue", label: "Venue" },
   { href: "/explore", label: "Explore" },
@@ -48,7 +49,7 @@ export function Header() {
   }, [open]);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-border bg-white/92 backdrop-blur">
+    <header className="sticky top-0 z-50 print:hidden border-b border-border bg-white/92 backdrop-blur">
       <div className="mx-auto flex min-h-18 max-w-6xl items-center justify-between gap-2 px-4 py-2.5 sm:min-h-23 sm:gap-4 sm:px-8 sm:py-3">
         <Link href="/" className="flex min-w-0 items-center gap-2 sm:gap-3">
           <DnaIcon size={32} className="shrink-0 text-red sm:size-9.5" />
@@ -62,7 +63,7 @@ export function Header() {
           </span>
         </Link>
 
-        <div className="mr-auto hidden shrink-0 flex-col border-l border-border pl-3 sm:flex lg:pl-4">
+        <div className="mr-auto hidden shrink-0 flex-col border-l border-border pl-3 sm:flex lg:hidden xl:flex xl:pl-4">
           <span className="text-[9px] font-semibold uppercase leading-none tracking-[0.14em] text-ink-soft">
             Sponsored by
           </span>
@@ -76,14 +77,14 @@ export function Header() {
           />
         </div>
 
-        <nav className="hidden items-center gap-x-7 lg:flex">
+        <nav className="hidden items-center gap-x-5 lg:flex xl:gap-x-7">
           {navLinks.map((link) => {
             const active = isActive(pathname, link.href);
             return (
               <Link
                 key={link.href}
                 href={link.href}
-                className={`nav-link relative py-1 text-[17px] font-semibold ${
+                className={`nav-link relative whitespace-nowrap py-1 text-base font-semibold xl:text-[17px] ${
                   active ? "text-red" : "text-ink hover:text-red"
                 }`}
               >

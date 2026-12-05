@@ -25,7 +25,7 @@ export function BackToTop() {
             : "smooth",
         })
       }
-      className={`fixed bottom-5 right-5 z-40 flex h-12 w-12 items-center justify-center rounded-full border border-border bg-white text-ink shadow-lg transition-all duration-300 hover:border-red hover:text-red focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red ${
+      className={`fixed bottom-5 right-5 z-40 print:hidden flex h-12 w-12 items-center justify-center rounded-full border border-border bg-white text-ink shadow-lg transition-all duration-300 hover:border-red hover:text-red focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red ${
         shown ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-3 opacity-0"
       }`}
     >
