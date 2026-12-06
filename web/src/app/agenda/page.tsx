@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { PageHero, Section } from "@/components/Section";
 import { DownloadIcon } from "@/components/icons";
+import { DayStatusTag } from "@/components/LiveStatus";
 import { agenda, agendaPdf, speakersPoster, type AgendaSlot } from "@/content";
 
 export const metadata: Metadata = {
@@ -113,14 +114,17 @@ export default function AgendaPage() {
         </nav>
       </Section>
 
-      {agenda.map((d) => {
+      {agenda.map((d, di) => {
         const before = d.parallel ? d.slots.slice(0, d.parallelAfter) : d.slots;
         const after = d.parallel ? d.slots.slice(d.parallelAfter) : [];
         return (
           <Section key={d.id} id={d.id} className="scroll-mt-24">
             <header className="mb-5 flex flex-wrap items-end justify-between gap-x-6 gap-y-1 border-b border-border pb-4">
               <div>
-                <div className="text-sm font-bold uppercase tracking-wider text-red">{d.day}</div>
+                <div className="text-sm font-bold uppercase tracking-wider text-red">
+                  {d.day}
+                  <DayStatusTag dayIndex={di} />
+                </div>
                 <h2 className="font-heading text-[26px] leading-tight text-ink sm:text-[32px]">{d.date}</h2>
               </div>
               <p className="text-ink-mid">{d.theme}</p>

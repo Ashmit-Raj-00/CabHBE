@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Lora, Work_Sans } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/Header";
+import { LiveBanner } from "@/components/LiveStatus";
 import { Footer } from "@/components/Footer";
 import { BackgroundBlobs } from "@/components/BackgroundBlobs";
 import { BackToTop } from "@/components/BackToTop";
@@ -47,6 +48,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="en" className={`${lora.variable} ${workSans.variable} h-full antialiased`}>
       <body className="flex min-h-full flex-col font-sans text-ink">
         <BackgroundBlobs />
+        <LiveBanner />
         <Header />
         <main className="flex-1">{children}</main>
         <BackToTop />

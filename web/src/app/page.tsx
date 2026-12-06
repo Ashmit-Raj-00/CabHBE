@@ -7,6 +7,7 @@ import { StatCard, DateTimeline, Badge, FeeCard } from "@/components/cards";
 import { ThemeBook } from "@/components/ThemeBook";
 import { AdvisorMarquee } from "@/components/AdvisorMarquee";
 import { ConclavePopup } from "@/components/ConclavePopup";
+import { HeroActions, HeroStatusLabel } from "@/components/LiveStatus";
 import {
   CalendarIcon,
   PinIcon,
@@ -86,12 +87,7 @@ export default function Home() {
             </p>
 
             <div className="flex flex-wrap items-center gap-3 sm:mt-1 sm:gap-4">
-              <Button href="/registration" variant="cream">
-                Register Now
-              </Button>
-              <Button href="/agenda" variant="outline-light">
-                View Agenda <ArrowRightIcon size={20} />
-              </Button>
+              <HeroActions />
             </div>
 
             <HeroPartners className="hidden lg:block" />
@@ -102,7 +98,7 @@ export default function Home() {
             <div className="flex items-center gap-5 border-b border-border pb-6">
               <CountdownBadge />
               <div>
-                <div className="text-sm font-semibold text-ink-soft">Conference begins</div>
+                <HeroStatusLabel />
                 <div className="font-heading text-2xl leading-tight text-ink">{event.dates}</div>
               </div>
             </div>
@@ -115,8 +111,8 @@ export default function Home() {
               />
               <GlanceRow
                 icon={<CalendarIcon size={20} />}
-                label="Abstract deadline"
-                value={abstractDeadline}
+                label="Programme"
+                value="6 plenaries, 9 keynotes & 45 paper talks"
               />
               <GlanceRow
                 icon={<DnaIcon size={20} />}

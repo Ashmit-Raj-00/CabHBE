@@ -8,6 +8,10 @@ const nextConfig: NextConfig = {
   trailingSlash: true,
   // Image resizing needs a server; images in public/ are served as they are.
   images: { unoptimized: true },
+  // When the site was built. Pages are pre-rendered at build time, so the
+  // "live / upcoming / over" status is first drawn for this moment, then each
+  // visitor's browser switches it to the real current time.
+  env: { BUILD_TIME: String(Date.now()) },
 };
 
 export default nextConfig;
